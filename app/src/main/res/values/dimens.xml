@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_h">24dp</dimen>
+    <dimen name="screen_padding_top">24dp</dimen>
+    <dimen name="screen_padding_bottom">24dp</dimen>
+    <dimen name="gap">16dp</dimen>
+    <dimen name="gap_small">8dp</dimen>
+    <dimen name="gap_tiny">4dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_small_height">44dp</dimen>
+    <dimen name="chip_height">48dp</dimen>
+    <dimen name="input_height">52dp</dimen>
+    <dimen name="input_big_height">64dp</dimen>
+    <dimen name="icon_button_size">44dp</dimen>
+    <dimen name="color_dot_outer">52dp</dimen>
+    <dimen name="color_dot_inner">44dp</dimen>
+    <dimen name="achievement_circle">72dp</dimen>
+    <dimen name="progress_height">14dp</dimen>
+    <dimen name="avatar_size">128dp</dimen>
+    <dimen name="author_header_height">220dp</dimen>
+    <dimen name="author_avatar_top">156dp</dimen>
+</resources>

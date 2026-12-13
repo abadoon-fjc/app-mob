@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.BB.Screen">
+    <ImageButton
+        android:id="@+id/btnBack"
+        style="@style/Widget.BB.IconButton"
+        android:contentDescription="@string/cd_back"
+        android:src="@drawable/ic_back" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Text.BB.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/topup_title" />
+
+            <TextView
+                android:id="@+id/tvGoalName"
+                style="@style/Text.BB.Strong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap_tiny"
+                android:textSize="20sp" />
+
+            <LinearLayout
+                style="@style/Widget.BB.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap_small"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/Text.BB.Muted"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/topup_available" />
+
+                <TextView
+                    android:id="@+id/tvAvailable"
+                    style="@style/Text.BB.Strong"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvNoGoals"
+                style="@style/Text.BB.Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/topup_no_goals"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/Text.BB.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/topup_amount_label" />
+
+            <EditText
+                android:id="@+id/etAmount"
+                style="@style/Widget.BB.Input.Big"
+                android:hint="@string/hint_zero"
+                android:importantForAutofill="no"
+                android:inputType="number" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap_small"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnQuick500"
+                    style="@style/Widget.BB.Button.Quick"
+                    android:text="@string/quick_500" />
+
+                <Button
+                    android:id="@+id/btnQuick1000"
+                    style="@style/Widget.BB.Button.Quick"
+                    android:layout_marginStart="@dimen/gap_small"
+                    android:text="@string/quick_1000" />
+
+                <Button
+                    android:id="@+id/btnQuickAll"
+                    style="@style/Widget.BB.Button.Quick"
+                    android:layout_marginStart="@dimen/gap_small"
+                    android:text="@string/quick_all" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/Widget.BB.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Text.BB.Muted"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/topup_balance_after" />
+
+                    <TextView
+                        android:id="@+id/tvBalanceAfter"
+                        style="@style/Text.BB.Strong"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/gap_small"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvGoalAfterLabel"
+                        style="@style/Text.BB.Muted"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:id="@+id/tvGoalAfterValue"
+                        style="@style/Text.BB.Strong"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvError"
+                style="@style/Text.BB.Error"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap" />
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnTransfer"
+        style="@style/Widget.BB.Button.Primary"
+        android:layout_marginTop="@dimen/gap"
+        android:text="@string/btn_transfer" />
+</LinearLayout>

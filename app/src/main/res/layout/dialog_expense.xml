@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/Text.BB.Muted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/expense_subtitle" />
+
+        <TextView
+            style="@style/Text.BB.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/expense_amount_label" />
+
+        <EditText
+            android:id="@+id/etAmount"
+            style="@style/Widget.BB.Input.Big"
+            android:hint="@string/hint_expense_amount"
+            android:importantForAutofill="no"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/Text.BB.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/expense_category_label" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.constraintlayout.helper.widget.Flow
+                android:id="@+id/categoryFlow"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:constraint_referenced_ids="chipFood,chipTransport,chipGames,chipClothes,chipOther"
+                app:flow_horizontalBias="0"
+                app:flow_horizontalGap="8dp"
+                app:flow_horizontalStyle="packed"
+                app:flow_verticalGap="8dp"
+                app:flow_wrapMode="chain"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/chipFood"
+                style="@style/Widget.BB.Button.Chip"
+                android:text="@string/cat_food" />
+
+            <Button
+                android:id="@+id/chipTransport"
+                style="@style/Widget.BB.Button.Chip"
+                android:text="@string/cat_transport" />
+
+            <Button
+                android:id="@+id/chipGames"
+                style="@style/Widget.BB.Button.Chip"
+                android:text="@string/cat_games" />
+
+            <Button
+                android:id="@+id/chipClothes"
+                style="@style/Widget.BB.Button.Chip"
+                android:text="@string/cat_clothes" />
+
+            <Button
+                android:id="@+id/chipOther"
+                style="@style/Widget.BB.Button.Chip"
+                android:text="@string/cat_other" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            style="@style/Text.BB.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/expense_note_label" />
+
+        <EditText
+            android:id="@+id/etNote"
+            style="@style/Widget.BB.Input"
+            android:hint="@string/hint_note"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences" />
+
+        <TextView
+            android:id="@+id/tvError"
+            style="@style/Text.BB.Error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/gap_small" />
+    </LinearLayout>

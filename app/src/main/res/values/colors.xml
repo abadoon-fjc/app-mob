@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bb_navy">#1B2A4A</color>
+    <color name="bb_navy_pressed">#2C4072</color>
+    <color name="bb_bg">#F5F7FB</color>
+    <color name="bb_white">#FFFFFF</color>
+    <color name="bb_card_border">#DCE2EE</color>
+    <color name="bb_muted">#5A6578</color>
+    <color name="bb_track">#E3E8F2</color>
+    <color name="bb_input_stroke">#9AA6BD</color>
+    <color name="bb_disabled">#AEB7C9</color>
+    <color name="bb_pressed_light">#E9EDF6</color>
+    <color name="bb_on_navy_muted">#C9D3E8</color>
+    <color name="bb_gold">#F2B84B</color>
+    <color name="bb_green">#0F7F55</color>
+    <color name="bb_blue">#2F5BD3</color>
+    <color name="bb_orange">#C77A12</color>
+    <color name="bb_purple">#9B3D8E</color>
+    <color name="bb_red">#C62828</color>
+    <color name="bb_red_pressed">#A31F1F</color>
+    <color name="bb_red_bg">#FDECEA</color>
+    <color name="bb_white_translucent">#33FFFFFF</color>
+    <color name="ic_launcher_background">#1B2A4A</color>
+</resources>

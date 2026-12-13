@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Text.BB" parent="" />
+
+    <style name="Widget.BB" parent="" />
+
+    <style name="Theme.BB" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/bb_navy</item>
+        <item name="colorPrimaryDark">@color/bb_bg</item>
+        <item name="colorAccent">@color/bb_navy</item>
+        <item name="android:windowBackground">@color/bb_bg</item>
+        <item name="android:statusBarColor">@color/bb_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/bb_bg</item>
+        <item name="android:textColorPrimary">@color/bb_navy</item>
+        <item name="android:textColorSecondary">@color/bb_muted</item>
+        <item name="android:textColorHint">@color/bb_input_stroke</item>
+        <item name="android:textColorHighlight">#332F5BD3</item>
+    </style>
+
+    <style name="Theme.BB.Author" parent="Theme.BB">
+        <item name="colorPrimaryDark">@color/bb_navy</item>
+        <item name="android:statusBarColor">@color/bb_navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.BB.Dialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">60%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="android:textColorPrimary">@color/bb_navy</item>
+        <item name="android:textColorSecondary">@color/bb_muted</item>
+        <item name="android:textColorHint">@color/bb_input_stroke</item>
+        <item name="colorAccent">@color/bb_navy</item>
+    </style>
+
+    <style name="Widget.BB.Screen">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@color/bb_bg</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">@dimen/screen_padding_h</item>
+        <item name="android:paddingEnd">@dimen/screen_padding_h</item>
+        <item name="android:paddingTop">@dimen/screen_padding_top</item>
+        <item name="android:paddingBottom">@dimen/screen_padding_bottom</item>
+    </style>
+
+    <style name="Widget.BB.Card">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">@dimen/card_padding</item>
+    </style>
+
+    <style name="Widget.BB.Card.Dark">
+        <item name="android:background">@drawable/bg_card_dark</item>
+        <item name="android:padding">24dp</item>
+    </style>
+
+    <style name="Widget.BB.ProgressTrack">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/progress_height</item>
+        <item name="android:background">@drawable/bg_progress_track</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:weightSum">100</item>
+    </style>
+
+    <style name="Widget.BB.ProgressFill">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/bg_progress_fill</item>
+    </style>
+
+    <style name="Text.BB.Title">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bb_navy</item>
+    </style>
+
+    <style name="Text.BB.Body">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/bb_navy</item>
+    </style>
+
+    <style name="Text.BB.Muted">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/bb_muted</item>
+    </style>
+
+    <style name="Text.BB.Label" parent="Text.BB.Muted">
+        <item name="android:layout_marginTop">@dimen/gap</item>
+        <item name="android:layout_marginBottom">@dimen/gap_tiny</item>
+    </style>
+
+    <style name="Text.BB.CardTitle">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/bb_navy</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Text.BB.Strong">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/bb_navy</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Text.BB.Link">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/bb_muted</item>
+        <item name="android:padding">@dimen/gap_small</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Text.BB.Error">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/bb_red</item>
+        <item name="android:background">@drawable/bg_error</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <style name="Widget.BB.Button" parent="Widget.AppCompat.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Widget.BB.Button.Primary">
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/bb_white</item>
+    </style>
+
+    <style name="Widget.BB.Button.Outline">
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:background">@drawable/bg_button_outline</item>
+        <item name="android:textColor">@color/bb_navy</item>
+    </style>
+
+    <style name="Widget.BB.Button.Small">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/button_small_height</item>
+        <item name="android:background">@drawable/bg_button_small</item>
+        <item name="android:textColor">@color/bb_navy</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+
+    <style name="Widget.BB.Button.Chip">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/chip_height</item>
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+    </style>
+
+    <style name="Widget.BB.Button.Quick">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/button_small_height</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Widget.BB.IconButton">
+        <item name="android:layout_width">@dimen/icon_button_size</item>
+        <item name="android:layout_height">@dimen/icon_button_size</item>
+        <item name="android:background">@drawable/bg_icon_button</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="Widget.BB.Input" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/bb_navy</item>
+        <item name="android:textColorHint">@color/bb_input_stroke</item>
+        <item name="android:singleLine">true</item>
+    </style>
+
+    <style name="Widget.BB.Input.Big">
+        <item name="android:layout_height">@dimen/input_big_height</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.BB.ColorDot">
+        <item name="android:layout_width">@dimen/color_dot_outer</item>
+        <item name="android:layout_height">@dimen/color_dot_outer</item>
+        <item name="android:layout_marginEnd">@dimen/gap_small</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:background">@drawable/bg_dot_ring</item>
+    </style>
+
+    <style name="Widget.BB.ColorDot.Inner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_marginEnd">0dp</item>
+        <item name="android:padding">0dp</item>
+    </style>
+
+    <style name="Widget.BB.AchievementCircle">
+        <item name="android:layout_width">@dimen/achievement_circle</item>
+        <item name="android:layout_height">@dimen/achievement_circle</item>
+        <item name="android:padding">17dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+
+    <style name="Text.BB.Caption">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/bb_navy</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Widget.BB.EyeButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_gravity">end|center_vertical</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="Widget.BB.Logo">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:background">@drawable/bg_logo</item>
+        <item name="android:padding">20dp</item>
+    </style>
+
+
+    <style name="Widget.BB.Banner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">top</item>
+        <item name="android:layout_margin">@dimen/gap</item>
+        <item name="android:padding">@dimen/gap</item>
+        <item name="android:background">@drawable/bg_banner</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:textColor">@color/bb_white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <style name="Widget.BB.Bubble">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/gap_small</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:maxWidth">300dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+        <item name="android:textIsSelectable">true</item>
+    </style>
+
+    <style name="Widget.BB.Bubble.Ai">
+        <item name="android:layout_gravity">start</item>
+        <item name="android:background">@drawable/bg_bubble_ai</item>
+        <item name="android:textColor">@color/bb_white</item>
+    </style>
+
+    <style name="Widget.BB.Bubble.User">
+        <item name="android:layout_gravity">end</item>
+        <item name="android:background">@drawable/bg_bubble_user</item>
+        <item name="android:textColor">@color/bb_navy</item>
+    </style>
+
+    <style name="Widget.BB.SendButton">
+        <item name="android:layout_width">@dimen/input_height</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:layout_marginStart">@dimen/gap_small</item>
+        <item name="android:background">@drawable/bg_send</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="Widget.BB.InfoBadge">
+        <item name="android:layout_width">28dp</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="android:background">@drawable/bg_info_badge</item>
+        <item name="android:padding">3dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+</resources>

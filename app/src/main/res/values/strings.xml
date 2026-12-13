@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BB</string>
+
+    <string name="money_format">%1$s&#160;₽</string>
+    <string name="percent_format">%1$d%%</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_ok">Готово</string>
+    <string name="btn_delete">Очистить</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_info">Об авторе</string>
+    <string name="cd_achievements">Достижения</string>
+
+    <string name="login_subtitle">Копи на цели и трать осознанно</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Пароль</string>
+    <string name="hint_email">name@example.com</string>
+    <string name="hint_password">Введите пароль</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_go_register">Создать аккаунт</string>
+    <string name="cd_toggle_password">Показать или скрыть пароль</string>
+    <string name="login_error_empty">Введите email или логин и пароль</string>
+    <string name="login_error_wrong">Неверный email, логин или пароль</string>
+    <string name="logo_description">Логотип BB</string>
+
+    <string name="register_title">Регистрация</string>
+    <string name="register_subtitle">Создай аккаунт, чтобы начать копить</string>
+    <string name="label_name">Имя</string>
+    <string name="hint_name">Как тебя зовут</string>
+    <string name="label_start_balance">Стартовый баланс, ₽</string>
+    <string name="hint_zero">0</string>
+    <string name="register_demo_title">Добавить демо-данные</string>
+    <string name="register_demo_hint">Заполнит баланс, цели и траты примерами, чтобы сразу всё посмотреть</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="register_error_fields">Заполните имя, логин, email и пароль</string>
+    <string name="register_error_email">Введите корректный email</string>
+    <string name="register_error_password">Пароль должен быть не короче 6 символов</string>
+    <string name="register_error_taken">Этот email уже зарегистрирован</string>
+    <string name="register_error_db">Не удалось создать аккаунт. Попробуйте ещё раз</string>
+
+    <string name="home_balance_label">Свободный баланс</string>
+    <string name="home_saved_in_goals">В целях накоплено: %1$s</string>
+    <string name="home_goals_title">Мои цели</string>
+    <string name="home_goals_empty">Целей пока нет. Создай первую в разделе «Мои цели».</string>
+    <string name="btn_my_goals">Мои цели</string>
+    <string name="btn_add_expense">Добавить трату</string>
+    <string name="btn_ai_advice">Совет ИИ</string>
+    <string name="btn_logout">Выйти из аккаунта</string>
+    <string name="cd_add_income">Пополнить баланс</string>
+    <plurals name="goals_count">
+        <item quantity="one">%d цель</item>
+        <item quantity="few">%d цели</item>
+        <item quantity="many">%d целей</item>
+        <item quantity="other">%d цели</item>
+    </plurals>
+
+    <string name="income_title">Пополнить баланс</string>
+    <string name="income_hint">Сумма дохода, ₽</string>
+    <string name="income_error">Введите сумму больше нуля</string>
+    <string name="toast_income_done">Баланс пополнен</string>
+
+    <string name="goal_amounts">%1$s из %2$s</string>
+    <string name="goal_reached">Достигнута</string>
+    <string name="btn_top_up_small">Пополнить</string>
+
+    <string name="goals_title">Мои цели</string>
+    <string name="goals_balance">Свободный баланс: %1$s</string>
+    <string name="goals_empty">Пока нет ни одной цели. Нажми «Добавить цель».</string>
+    <string name="btn_add_goal">+ Добавить цель</string>
+
+    <string name="new_goal_title">Новая цель</string>
+    <string name="label_goal_name">Название</string>
+    <string name="hint_goal_name">Например, Поездка на море</string>
+    <string name="label_goal_amount">Нужная сумма, ₽</string>
+    <string name="hint_goal_amount">45 000</string>
+    <string name="label_goal_color">Цвет цели</string>
+    <string name="new_goal_hint">Цель создаётся с нулевым накоплением. Деньги в неё переводятся из свободного баланса.</string>
+    <string name="btn_create_goal">Создать цель</string>
+    <string name="new_goal_error_name">Введите название цели</string>
+    <string name="new_goal_error_amount">Введите сумму больше нуля</string>
+    <string name="toast_goal_created">Цель создана</string>
+    <string name="cd_color_green">Зелёный</string>
+    <string name="cd_color_blue">Синий</string>
+    <string name="cd_color_orange">Оранжевый</string>
+    <string name="cd_color_purple">Фиолетовый</string>
+
+    <string name="topup_title">Пополнить цель</string>
+    <string name="topup_available">Доступно на балансе</string>
+    <string name="topup_amount_label">Сумма перевода, ₽</string>
+    <string name="quick_500">+500</string>
+    <string name="quick_1000">+1&#160;000</string>
+    <string name="quick_all">Всё</string>
+    <string name="topup_balance_after">Баланс после</string>
+    <string name="topup_goal_after">Цель «%1$s»</string>
+    <string name="topup_goal_after_value">%1$s (%2$d%%)</string>
+    <string name="btn_transfer">Перевести в цель</string>
+    <string name="topup_no_goals">Нет активных целей для пополнения. Сначала создай новую цель.</string>
+    <string name="topup_error_amount">Введите сумму больше нуля</string>
+    <string name="topup_error_balance">Недостаточно средств на балансе</string>
+    <string name="topup_error_exceeds">До цели осталось только %1$s</string>
+    <string name="topup_error_generic">Не удалось выполнить перевод</string>
+    <string name="toast_topup_done">Деньги переведены в цель</string>
+
+    <string name="expense_title">Новая трата</string>
+    <string name="expense_subtitle">Сумма спишется со свободного баланса</string>
+    <string name="expense_amount_label">Сумма, ₽</string>
+    <string name="expense_category_label">Категория</string>
+    <string name="expense_note_label">Заметка</string>
+    <string name="hint_expense_amount">450</string>
+    <string name="hint_note">Например, обед в кафе</string>
+    <string name="expense_error_amount">Введите сумму больше нуля</string>
+    <string name="expense_error_balance">Недостаточно средств на балансе</string>
+    <string name="toast_expense_saved">Трата сохранена</string>
+    <string name="cat_food">Еда</string>
+    <string name="cat_transport">Транспорт</string>
+    <string name="cat_games">Игры</string>
+    <string name="cat_clothes">Одежда</string>
+    <string name="cat_other">Другое</string>
+
+    <string name="ai_title">Совет ИИ-финансиста</string>
+    <string name="ai_data_line">Баланс %1$s · Траты за 30 дней %2$s · Целей: %3$d</string>
+    <string name="btn_new_advice">Получить новый совет</string>
+    <string name="ai_error_rate">Превышен лимит запросов или закончились средства на счёте API (ошибка 429).</string>
+    <string name="ai_error_network">Нет связи с сервером ИИ. Проверь интернет и адрес API.\n%1$s</string>
+    <string name="ai_error_server">Сервер ИИ временно недоступен. Попробуй позже.</string>
+    <string name="ai_error_empty">ИИ вернул пустой ответ. Попробуй ещё раз.</string>
+    <string name="ai_error_other">Не удалось получить совет: %1$s</string>
+    <string name="ai_prompt_category_line">• %1$s: %2$s</string>
+    <string name="ai_prompt_goal_line">• %1$s: накоплено %2$s из %3$s (%4$d%%)</string>
+    <string name="ai_prompt_no_expenses">трат нет</string>
+    <string name="ai_prompt_no_goals">целей нет</string>
+
+    <string name="ach_title">Достижения</string>
+    <string name="ach_level">Уровень %1$d</string>
+    <string name="ach_streak_label">дней без лишних трат</string>
+    <string name="ach_first_expense">Первая трата</string>
+    <string name="ach_goal_50">Цель на 50%</string>
+    <string name="ach_week">Неделя в плюсе</string>
+    <string name="ach_goal_done">Цель достигнута</string>
+    <string name="ach_month">Месяц в лимите</string>
+    <string name="ach_saved_100k">Накопил 100&#160;000&#160;₽</string>
+    <string-array name="level_titles">
+        <item>Новичок</item>
+        <item>Аккуратный</item>
+        <item>Расчётливый</item>
+        <item>Бережливый</item>
+        <item>Накопитель</item>
+        <item>Финансист</item>
+        <item>Мастер бюджета</item>
+    </string-array>
+
+    <string name="author_screen_title">Об авторе</string>
+    <string name="author_text">Индивидуальный проект на тему «%1$s» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент %2$s группы %3$s. Руководитель проекта %4$s.</string>
+    <string name="author_project_topic">BB — приложение для учёта бюджета и накоплений с ИИ-советником</string>
+    <string name="author_student_name">Прохоров Николай Валерьевич</string>
+    <string name="author_group">407-ИС-23</string>
+    <string name="author_supervisor">Кусков Федор Витальевич</string>
+    <string name="cd_author_photo">Фотография автора</string>
+
+    <string name="chat_hint">Спросите ИИ о своих финансах</string>
+    <string name="chat_empty">Здесь будет ваша переписка с ИИ-финансистом. Задайте вопрос или запросите совет.</string>
+    <string name="chat_typing">ИИ печатает…</string>
+    <string name="chat_advice_request">Дай мне новый совет по моим финансам</string>
+    <string name="chat_clear_title">Очистить чат?</string>
+    <string name="chat_clear_message">Вся переписка с ИИ будет удалена.</string>
+    <string name="cd_send">Отправить</string>
+    <string name="cd_clear_chat">Очистить чат</string>
+    <string name="ai_error_no_key">API-ключ не задан. Укажите его в файле local.properties в строке OPENAI_API_KEY и пересоберите приложение.</string>
+    <string name="ai_error_unauthorized">API отклонил ключ (ошибка 401). Проверьте OPENAI_API_KEY в файле local.properties.</string>
+    <string name="ai_system_prompt">Ты — дружелюбный персональный финансовый консультант в приложении BB для учёта бюджета и накоплений. Ты ведёшь чат с пользователем на русском языке. Отвечай кратко и по делу (обычно 2–4 предложения), без markdown и без списков. Опирайся на данные пользователя ниже и не выдумывай цифры. Когда просят совет, назови категорию, где можно сократить траты, и покажи, как это приблизит одну из целей. Если вопрос не про финансы, вежливо верни разговор к деньгам.\n\nДанные пользователя:\n%1$s</string>
+    <string name="ai_data_block">Свободный баланс: %1$s.\nТраты за последние 30 дней: %2$s.\nТраты по категориям:\n%3$s\nЦели накопления:\n%4$s</string>
+
+    <string name="notify_goal_reached">Цель «%1$s» достигнута! Поздравляем!</string>
+    <string name="cd_info_achievement">Как получить достижение</string>
+    <string name="ach_first_expense_desc">Добавьте хотя бы одну трату кнопкой «−» на главном экране.</string>
+    <string name="ach_goal_50_desc">Накопите в любой цели не меньше половины нужной суммы. Переводите деньги кнопкой «Пополнить».</string>
+    <string name="ach_week_desc">Не делайте лишних трат 7 дней подряд: счётчик «дней без лишних трат» должен дойти до 7.</string>
+    <string name="ach_goal_done_desc">Накопите в любой цели 100% нужной суммы.</string>
+    <string name="ach_month_desc">Не делайте лишних трат 30 дней подряд: счётчик «дней без лишних трат» должен дойти до 30.</string>
+    <string name="ach_saved_100k_desc">Общая сумма накоплений во всех ваших целях должна достичь 100&#160;000&#160;₽.</string>
+    <string name="streak_info_title">Дни без лишних трат</string>
+    <string name="cd_streak_info">Как считаются дни без лишних трат</string>
+    <string name="streak_info_text">Это серия дней подряд, в которые вы не тратили деньги на необязательное.\n\nЛишними считаются траты в категориях «Игры», «Одежда» и «Другое». Траты на «Еду» и «Транспорт» серию не прерывают.\n\nСчётчик показывает, сколько полных суток прошло с вашей последней лишней траты. Если таких трат ещё не было, отсчёт идёт с момента регистрации.\n\nКак только вы добавите трату в одной из лишних категорий, счётчик сбросится в 0 и серия начнётся заново.\n\n7 дней подряд открывают достижение «Неделя в плюсе», 30 дней — «Месяц в лимите».</string>
+    <string name="label_login">Логин</string>
+    <string name="hint_login">Например, nikolay_p</string>
+    <string name="label_email_or_login">Email или логин</string>
+    <string name="hint_email_or_login">name@example.com или логин</string>
+    <string name="register_error_login">Логин: 3–20 символов, латиница, цифры, точка и «_»</string>
+    <string name="register_error_login_taken">Этот логин уже занят</string>
+    <string name="cd_profile">Личный кабинет</string>
+    <string name="profile_title">Личный кабинет</string>
+    <string name="profile_member_since">В BB с %1$s</string>
+    <string name="profile_stats_balance">Баланс</string>
+    <string name="profile_stats_goals">Целей</string>
+    <string name="profile_stats_level">Уровень</string>
+    <string name="profile_data_title">Личные данные</string>
+    <string name="btn_save_profile">Сохранить изменения</string>
+    <string name="profile_saved">Данные профиля сохранены</string>
+    <string name="profile_error_fields">Заполните имя, логин и email</string>
+    <string name="profile_error_taken_login">Этот логин уже занят другим пользователем</string>
+    <string name="profile_error_taken_email">Этот email уже используется другим пользователем</string>
+    <string name="profile_error_db">Не удалось сохранить данные. Попробуйте ещё раз</string>
+    <string name="password_title">Смена пароля</string>
+    <string name="label_current_password">Текущий пароль</string>
+    <string name="label_new_password">Новый пароль</string>
+    <string name="label_repeat_password">Повторите новый пароль</string>
+    <string name="hint_new_password">Не короче 6 символов</string>
+    <string name="btn_change_password">Сменить пароль</string>
+    <string name="password_changed">Пароль успешно изменён</string>
+    <string name="password_error_fields">Заполните все поля пароля</string>
+    <string name="password_error_short">Новый пароль должен быть не короче 6 символов</string>
+    <string name="password_error_mismatch">Новые пароли не совпадают</string>
+    <string name="password_error_same">Новый пароль совпадает с текущим</string>
+    <string name="password_error_wrong">Текущий пароль указан неверно</string>
+    <string name="password_error_db">Не удалось сменить пароль. Попробуйте ещё раз</string>
+    <string name="profile_account_title">Аккаунт</string>
+    <string name="btn_delete_account">Удалить аккаунт</string>
+    <string name="delete_account_title">Удалить аккаунт?</string>
+    <string name="delete_account_message">Будут безвозвратно удалены ваши цели, траты и переписка с ИИ. Отменить это действие нельзя.</string>
+    <string name="btn_delete_confirm">Удалить</string>
+    <string name="delete_account_done">Аккаунт удалён</string>
+    <string name="btn_edit_profile">Изменить данные</string>
+    <string name="edit_profile_title">Изменение данных</string>
+    <string name="change_password_title">Смена пароля</string>
+    <string name="nav_ai">Совет ИИ</string>
+    <string name="nav_goals">Мои цели</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="cd_add_expense">Добавить трату</string>
+    <string name="nav_home">Главная</string>
+    <string name="logout_title">Выйти из аккаунта?</string>
+    <string name="logout_message">Вы сможете войти снова по email или логину.</string>
+    <string name="btn_logout_confirm">Выйти</string>
+</resources>

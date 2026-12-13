@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.BB.Screen">
+    <ImageButton
+        android:id="@+id/btnBack"
+        style="@style/Widget.BB.IconButton"
+        android:contentDescription="@string/cd_back"
+        android:src="@drawable/ic_back" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Text.BB.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/new_goal_title" />
+
+            <TextView
+                style="@style/Text.BB.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap_small"
+                android:text="@string/label_goal_name" />
+
+            <EditText
+                android:id="@+id/etGoalName"
+                style="@style/Widget.BB.Input"
+                android:hint="@string/hint_goal_name"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences" />
+
+            <TextView
+                style="@style/Text.BB.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_goal_amount" />
+
+            <EditText
+                android:id="@+id/etGoalAmount"
+                style="@style/Widget.BB.Input"
+                android:hint="@string/hint_goal_amount"
+                android:importantForAutofill="no"
+                android:inputType="number" />
+
+            <TextView
+                style="@style/Text.BB.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_goal_color" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <FrameLayout
+                    android:id="@+id/dotGreen"
+                    style="@style/Widget.BB.ColorDot"
+                    android:contentDescription="@string/cd_color_green">
+
+                    <View
+                        style="@style/Widget.BB.ColorDot.Inner"
+                        android:background="@drawable/dot_green" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/dotBlue"
+                    style="@style/Widget.BB.ColorDot"
+                    android:contentDescription="@string/cd_color_blue">
+
+                    <View
+                        style="@style/Widget.BB.ColorDot.Inner"
+                        android:background="@drawable/dot_blue" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/dotOrange"
+                    style="@style/Widget.BB.ColorDot"
+                    android:contentDescription="@string/cd_color_orange">
+
+                    <View
+                        style="@style/Widget.BB.ColorDot.Inner"
+                        android:background="@drawable/dot_orange" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/dotPurple"
+                    style="@style/Widget.BB.ColorDot"
+                    android:contentDescription="@string/cd_color_purple">
+
+                    <View
+                        style="@style/Widget.BB.ColorDot.Inner"
+                        android:background="@drawable/dot_purple" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/Widget.BB.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Text.BB.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/new_goal_hint" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvError"
+                style="@style/Text.BB.Error"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap" />
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnCreateGoal"
+        style="@style/Widget.BB.Button.Primary"
+        android:layout_marginTop="@dimen/gap"
+        android:text="@string/btn_create_goal" />
+</LinearLayout>
