@@ -232,4 +232,8 @@
     <string name="logout_title">Выйти из аккаунта?</string>
     <string name="logout_message">Вы сможете войти снова по email или логину.</string>
     <string name="btn_logout_confirm">Выйти</string>
+    <string name="btn_delete_goal">Удалить цель</string>
+    <string name="delete_goal_title">Удалить цель?</string>
+    <string name="delete_goal_message">Цель «%1$s» будет удалена. Накопленные %2$s вернутся в свободный баланс.</string>
+    <string name="toast_goal_deleted">Цель удалена</string>
 </resources>

@@ -54,7 +54,12 @@ class HomeFragment : Fragment() {
         binding.tvGoalsCount.text = resources.getQuantityString(R.plurals.goals_count, goals.size, goals.size)
 
         binding.tvGoalsEmpty.isVisible = goals.isEmpty()
-        GoalCards.populate(binding.goalsContainer, layoutInflater, goals) { goal ->
+        GoalCards.populate(
+            binding.goalsContainer,
+            layoutInflater,
+            goals,
+            onDelete = { goal -> DeleteGoalDialog.show(this, goal) { if (_binding != null) refresh() } }
+        ) { goal ->
             navigator().open(TopUpFragment.newInstance(goal.id))
         }
     }

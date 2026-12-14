@@ -23,17 +23,26 @@ class GoalsFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        binding.btnAddGoal.setOnClickListener { navigator().open(NewGoalFragment()) }
+
+        refresh()
+    }
+
+    private fun refresh() {
         val userId = session.userId
         val balance = repository.getUser(userId)?.balance ?: 0L
         val goals = repository.getGoals(userId)
 
         binding.tvBalance.text = getString(R.string.goals_balance, Money.format(requireContext(), balance))
         binding.tvGoalsEmpty.isVisible = goals.isEmpty()
-        GoalCards.populate(binding.goalsContainer, layoutInflater, goals) { goal ->
+        GoalCards.populate(
+            binding.goalsContainer,
+            layoutInflater,
+            goals,
+            onDelete = { goal -> DeleteGoalDialog.show(this, goal) { if (_binding != null) refresh() } }
+        ) { goal ->
             navigator().open(TopUpFragment.newInstance(goal.id))
         }
-
-        binding.btnAddGoal.setOnClickListener { navigator().open(NewGoalFragment()) }
     }
 
     override fun onDestroyView() {

@@ -137,7 +137,7 @@ class BBRepository(context: Context) {
         val result = ArrayList<Goal>()
         helper.readableDatabase.rawQuery(
             "SELECT id, user_id, title, target, saved, color, created_at FROM goals " +
-                "WHERE user_id = ? ORDER BY (saved >= target) ASC, id ASC",
+                    "WHERE user_id = ? ORDER BY (saved >= target) ASC, id ASC",
             arrayOf(userId.toString())
         ).use { c ->
             while (c.moveToNext()) result.add(c.toGoal())
@@ -164,6 +164,20 @@ class BBRepository(context: Context) {
             put("created_at", System.currentTimeMillis())
         }
         return helper.writableDatabase.insert("goals", null, values)
+    }
+
+    fun deleteGoal(userId: Long, goalId: Long): Boolean {
+        val db = helper.writableDatabase
+        db.beginTransaction()
+        try {
+            val goal = getGoal(goalId)?.takeIf { it.userId == userId } ?: return false
+            db.delete("goals", "id = ?", arrayOf(goalId.toString()))
+            db.execSQL("UPDATE users SET balance = balance + ? WHERE id = ?", arrayOf<Any>(goal.saved, userId))
+            db.setTransactionSuccessful()
+            return true
+        } finally {
+            db.endTransaction()
+        }
     }
 
     fun topUp(userId: Long, goalId: Long, amount: Long): TopUpResult {

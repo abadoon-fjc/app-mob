@@ -17,20 +17,27 @@ object GoalCards {
         container: LinearLayout,
         inflater: LayoutInflater,
         goals: List<Goal>,
+        onDelete: (Goal) -> Unit,
         onTopUp: (Goal) -> Unit
     ) {
         container.removeAllViews()
         goals.forEach { goal ->
             val item = ItemGoalBinding.inflate(inflater, container, false)
-            bind(item, goal, onTopUp)
+            bind(item, goal, onDelete, onTopUp)
             container.addView(item.root)
         }
     }
 
-    private fun bind(item: ItemGoalBinding, goal: Goal, onTopUp: (Goal) -> Unit) {
+    private fun bind(
+        item: ItemGoalBinding,
+        goal: Goal,
+        onDelete: (Goal) -> Unit,
+        onTopUp: (Goal) -> Unit
+    ) {
         val context = item.root.context
 
         item.tvGoalTitle.text = goal.title
+        item.btnGoalDelete.setOnClickListener { onDelete(goal) }
         item.tvGoalPercent.text = context.getString(R.string.percent_format, goal.percent)
         item.tvGoalAmounts.text = context.getString(
             R.string.goal_amounts,

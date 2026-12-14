@@ -26,6 +26,11 @@ class BBDialog(private val context: Context) {
         binding.tvDialogMessage.isVisible = true
     }
 
+    fun message(text: CharSequence) = apply {
+        binding.tvDialogMessage.text = text
+        binding.tvDialogMessage.isVisible = true
+    }
+
     fun content(view: View) = apply {
         binding.dialogContent.addView(view)
         binding.dialogContent.isVisible = true
