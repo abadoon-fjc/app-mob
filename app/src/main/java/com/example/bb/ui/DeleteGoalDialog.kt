@@ -9,10 +9,12 @@ object DeleteGoalDialog {
 
     fun show(fragment: Fragment, goal: Goal, onDeleted: () -> Unit) {
         val context = fragment.requireContext()
+        val saved = Money.format(context, goal.saved)
+        val messageRes = if (goal.reached) R.string.delete_goal_reached_message else R.string.delete_goal_message
 
         BBDialog(context)
             .title(R.string.delete_goal_title)
-            .message(fragment.getString(R.string.delete_goal_message, goal.title, Money.format(context, goal.saved)))
+            .message(fragment.getString(messageRes, goal.title, saved))
             .negative()
             .positive(R.string.btn_delete_confirm, danger = true) {
                 if (fragment.repository.deleteGoal(fragment.session.userId, goal.id)) {

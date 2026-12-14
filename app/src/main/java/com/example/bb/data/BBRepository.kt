@@ -172,7 +172,9 @@ class BBRepository(context: Context) {
         try {
             val goal = getGoal(goalId)?.takeIf { it.userId == userId } ?: return false
             db.delete("goals", "id = ?", arrayOf(goalId.toString()))
-            db.execSQL("UPDATE users SET balance = balance + ? WHERE id = ?", arrayOf<Any>(goal.saved, userId))
+            if (!goal.reached) {
+                db.execSQL("UPDATE users SET balance = balance + ? WHERE id = ?", arrayOf<Any>(goal.saved, userId))
+            }
             db.setTransactionSuccessful()
             return true
         } finally {
