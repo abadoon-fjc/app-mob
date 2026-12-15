@@ -29,6 +29,6 @@ class SessionManager(context: Context) {
         private const val PREFS_NAME = "bb_session"
         private const val KEY_USER_ID = "user_id"
         private const val DEFAULT_BASE_URL = "https://api.openai.com/v1"
-        private const val DEFAULT_MODEL = "gpt-4o-mini"
+        private const val DEFAULT_MODEL = "gpt-6.2-sol"
     }
 }
